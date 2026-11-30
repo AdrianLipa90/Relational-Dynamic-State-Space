@@ -1,0 +1,11 @@
+{
+  "scope": "finite exact arithmetic checks, not proof of physical dynamics",
+  "three_label_exhaustive_depths": 10,
+  "summable_hazard_checks": 100,
+  "uniform_bound_checks": 729,
+  "zero_and_unit_hazard_checks": 2,
+  "p": "2/3",
+  "expected_attempts": "3/2",
+  "survival_n10": "1/59049",
+  "all_checks_pass": true
+}
