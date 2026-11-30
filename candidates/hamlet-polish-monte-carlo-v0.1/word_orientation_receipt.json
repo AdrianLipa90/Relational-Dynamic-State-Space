@@ -1,0 +1,13 @@
+{
+  "scope": "exact finite role and first-passage diagnostic; no physical CP",
+  "probability_checks": 3536,
+  "symmetric_controls": 288,
+  "selected_role_order_parameters": [
+    1,
+    -1
+  ],
+  "unmarked_parameter": 0,
+  "global_phase_equivalence": true,
+  "carrier_occurrence_separation": true,
+  "status": "PASS"
+}
