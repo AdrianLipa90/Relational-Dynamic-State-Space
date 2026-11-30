@@ -18,6 +18,8 @@ where \((p,q)\) is tensor rank, \(\omega\in\{-1,+1\}^{*}\) is the exact path-lab
 
 ## First Law foundation
 
+Research extension (candidate, conditional): [Polish Monte Carlo — First Hamlet retry](docs/HAMLET_POLISH_MONTE_CARLO_V0_1.md). The first-passage theorem adds a retry process and a conditional success probability; it leaves the canonical probability-free role algebra unchanged.
+
 The claim ledger now carries exactly one foundational law. The historical
 identifier `A0` is retained for compatibility, but its canonical status is
 `FOUNDATIONAL_LAW`:
